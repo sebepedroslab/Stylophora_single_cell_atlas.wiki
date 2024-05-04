@@ -9,3 +9,30 @@ the three Stylophora life stages (coral, polyp, larva) generated in this study, 
 ├── 07_Metacell_Hydra.Rmd
 ├── 08_Cross_species_comparison.Rmd 
 ```
+
+The output from each Rmarkdown file is saved in a separate directory. The output from metacell analyses is in the respective `clustering_*` directories, each of which contains a single-cell database (`scdb`) folder, and optionally other files ndependent of metacell clustering.(e.g. blacklisted genes list).  
+```
+├── clustering_coral
+│   ├── scdb
+│   ├── coral_bl_extended.txt
+│   └── symbio_signal.rds
+├── clustering_hydra
+│   └── scdb
+├── clustering_larva
+│   └── scdb
+├── clustering_nematostella
+│   └── scdb
+├── clustering_polyp
+│   └── scdb
+├── clustering_xenia
+│   ├── scdb
+│   └── xenia_bl.txt
+``` 
+
+Annotation files used in the analyses are organised in separate per-species directories (Stylophora annotations are in the `annotation` folder, others as indicated).
+```
+├── annotation
+├── annotation_hydra
+├── annotation_nematostella
+├── annotation_xenia
+```
